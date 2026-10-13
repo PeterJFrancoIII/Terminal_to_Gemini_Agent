@@ -1,11 +1,17 @@
 # Shared Cognitive Memory — Golden Master
 
-**Locked:** 2026-09-15 (America/New_York)
-**Status:** GOLDEN MASTER
-**Repository:** `PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent`
-**Canonical path:** `docs/shared-cognitive-memory/`
+> [!IMPORTANT]
+> **SUPERSEDED BY DEDICATED REPOSITORY RELEASE 3.0 (October 13, 2026):**  
+> This 2026-09-15 Golden Master is preserved as an immutable historical baseline.  
+> The current authoritative Golden Master registry is maintained in the dedicated repository:  
+> 👉 [**PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/docs/GOLDEN_MASTER.md**](https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/blob/main/docs/GOLDEN_MASTER.md)
 
-This directory state is the approved golden master baseline for the Shared Cognitive Memory program. Agents must treat this snapshot as the known-good reference implementation/specification and must not silently redefine its architecture, policy, synchronization model, or agent rules.
+**Locked:** 2026-09-15 (America/New_York)  
+**Status:** HISTORICAL BASELINE (Superseded by Release 3.0)  
+**Repository:** `PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent`  
+**Canonical path:** `docs/shared-cognitive-memory/`  
+
+This directory state is the historical 2026-09-15 golden master baseline for the Shared Cognitive Memory program.
 
 ## Locked baseline
 

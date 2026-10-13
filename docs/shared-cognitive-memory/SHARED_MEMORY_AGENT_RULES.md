@@ -1,15 +1,19 @@
 # Shared Cognitive Memory — Universal Agent Rules
 
-> **Canonical operating authority:**
-> https://github.com/PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent/tree/main/docs/shared-cognitive-memory
+> [!IMPORTANT]
+> **REPOSITORY MIGRATION NOTICE (October 13, 2026):**  
+> Shared Cognitive Memory has migrated to its own dedicated repository:  
+> 👉 [**PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations**](https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations)  
+> **New Canonical Authority & Citation:**  
+> `Shared Memory MCP Rules: https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/tree/main/docs/SHARED_MEMORY_AGENT_RULES.md`
 >
-> Every Gemini, GPT/ChatGPT, Codex, Antigravity, or other authorized agent performing Shared Memory MCP work MUST consult this GitHub reference before substantial Shared Memory work and MUST cite it when performing Shared Memory architecture or coordination work.
+> *(Historical rules preserved below for reference.)*
 
 ## 1. GitHub-Canonical Guidance
-- This GitHub directory is the canonical public operating specification for the Shared Cognitive Memory system.
+- The new dedicated repository `PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations` is the authoritative public operating specification.
 - Future chats and agents must use it as their guidance rather than relying solely on remembered instructions, copied prompts, stale handoffs, or local prose.
 - Required architecture/coordination citation:
-  `Shared Memory MCP Rules: https://github.com/PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent/tree/main/docs/shared-cognitive-memory`
+  `Shared Memory MCP Rules: https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/tree/main/docs/SHARED_MEMORY_AGENT_RULES.md`
 - If observed runtime behavior conflicts with these docs, report the discrepancy and resolve it explicitly; never silently redefine the canonical system.
 
 ## 2. Single Source of Truth

@@ -1,9 +1,18 @@
 # Shared Cognitive Memory MCP Specification
 
-**Canonical operating specification:**
+> [!IMPORTANT]
+> **REPOSITORY MIGRATION NOTICE (October 13, 2026):**  
+> Shared Cognitive Memory has migrated to its own dedicated repository:  
+> 👉 [**PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations**](https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations)  
+> **New Canonical Specification:**  
+> `https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/tree/main/docs/MCP_SPEC.md`
+>
+> *(Historical specification preserved below for reference.)*
+
+**Historical specification:**
 https://github.com/PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent/tree/main/docs/shared-cognitive-memory
 
-Every Gemini, GPT/ChatGPT, Codex, Antigravity, and other authorized agent performing Shared Memory MCP work must consult and follow `SHARED_MEMORY_AGENT_RULES.md`. Shared Memory architecture/coordination work must cite this canonical GitHub directory.
+Every Gemini, GPT/ChatGPT, Codex, Antigravity, and other authorized agent performing Shared Memory MCP work must consult and follow `SHARED_MEMORY_AGENT_RULES.md`. Shared Memory architecture/coordination work must cite the dedicated repository.
 
 ## Non-Negotiable Invariants
 

@@ -1,16 +1,17 @@
 # Shared Cognitive Memory MCP
 
-> **CANONICAL SYSTEM OF RECORD FOR OPERATING GUIDANCE**
+> [!IMPORTANT]
+> **REPOSITORY MIGRATION NOTICE (October 13, 2026):**  
+> Shared Cognitive Memory has migrated to its own dedicated, independent GitHub repository:  
+> 👉 [**PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations**](https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations)  
 >
-> This directory is the authoritative public specification for how Gemini/Antigravity, GPT/ChatGPT, Codex, and every other authorized agent must use the Shared Cognitive Memory MCP.
+> All active specifications, multi-agent rules, client configurations, and golden master releases are now maintained at the new repository.  
+> **New Canonical Authority & Citation:**  
+> `Shared Memory MCP Rules: https://github.com/PeterJFrancoIII/Shared-Cognitive-Memory-for-Cross-Platform-AI-Conversations/tree/main/docs/SHARED_MEMORY_AGENT_RULES.md`
 >
-> Canonical URL: https://github.com/PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent/tree/main/docs/shared-cognitive-memory
+> *(This directory is preserved as a historical snapshot and migration pointer.)*
 
-## Mandatory Rule for Every Future Agent / Chat
-
-Before performing Shared Memory work, an agent MUST consult this GitHub directory and follow `SHARED_MEMORY_AGENT_RULES.md`. Any Shared Memory architecture, coordination, handoff, or implementation work MUST cite:
-
-`Shared Memory MCP Rules: https://github.com/PeterJFrancoIII/Gemini_To_Terminal_CLI_Remote_Agent/tree/main/docs/shared-cognitive-memory`
+## Historical Reference & Migration
 
 When another agent's Shared Memory work is used, also cite its exact provenance:
 
